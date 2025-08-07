@@ -2,6 +2,14 @@
 
 `noexit` is simple keepalive script to prevent a shell from exiting without busy waiting.
 
+## installation
+
+```
+❯❯❯ go install github.com/tristanfisher/noexit@latest
+```
+
+no external dependencies are required.
+
 ## usage
 
 build and:
